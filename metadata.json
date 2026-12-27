@@ -1,0 +1,6 @@
+{
+  "name": "Wapsi",
+  "description": "Pick up where you left off. Reads your commits, chat messages, and task updates to surface what changed while you were away.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
